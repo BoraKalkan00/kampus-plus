@@ -8,7 +8,8 @@ export interface ImageDef {
   to: string
 }
 
-const u = (id: string, icon: string, from: string, to: string): ImageDef => ({ id, icon, from, to })
+// id boş bırakılan görseller (uygun lisanslı fotoğraf doğrulanamadı) tasarımlı yedek görselle gösterilir.
+const u = (id: string, icon: string, from: string, to: string): ImageDef => ({ id: id || undefined, icon, from, to })
 
 export const IMAGES: Record<string, ImageDef> = {
   // Restoran kapakları
@@ -17,7 +18,7 @@ export const IMAGES: Record<string, ImageDef> = {
   'cover-doner': u('1555939594-58d7cb561ad1', 'flame', '#7a2e0e', '#ff9f43'),
   'cover-pizza': u('1513104890138-7c749659a591', 'pizza', '#9a1b1b', '#ffb347'),
   'cover-cafeteria': u('1567521464027-f127ff144326', 'utensils', '#0e9a59', '#a7f3d0'),
-  'cover-pide': u('1565299624946-b28f40a0ae38', 'flame', '#8a4b08', '#fcd34d'),
+  'cover-pide': u('', 'flame', '#8a4b08', '#fcd34d'),
   'cover-market-a': u('1542838132-92c53300491e', 'basket', '#0e7c4a', '#86efac'),
   'cover-market-b': u('1534723452862-4c874018d66d', 'basket', '#1d3266', '#93c5fd'),
   'cover-market-c': u('1604719312566-8912e9227c6a', 'basket', '#ff7a1a', '#fed7aa'),
@@ -30,8 +31,8 @@ export const IMAGES: Record<string, ImageDef> = {
   margherita: u('1574071318508-1cdbab80d002', 'pizza', '#dc2626', '#fef3c7'),
   pepperoni: u('1628840042765-356cda07504e', 'pizza', '#991b1b', '#fdba74'),
   veggiepizza: u('1571407970349-bc81e7e96d47', 'pizza', '#15803d', '#fde68a'),
-  pide: u('1565299624946-b28f40a0ae38', 'flame', '#92400e', '#fcd34d'),
-  lahmacun: u('1590947132387-155cc02f3212', 'flame', '#9a3412', '#fdba74'),
+  pide: u('', 'flame', '#92400e', '#fcd34d'),
+  lahmacun: u('', 'flame', '#9a3412', '#fdba74'),
   adana: u('1603360946369-dc9bb6258143', 'flame', '#7f1d1d', '#fb923c'),
   durum: u('1626700051175-6818013e1d4f', 'wrap', '#a16207', '#fde68a'),
   doner: u('1529006557810-274b9b2fc783', 'flame', '#7c2d12', '#fdba74'),
@@ -50,7 +51,7 @@ export const IMAGES: Record<string, ImageDef> = {
   cake: u('1578985545062-69928b1d9587', 'cake', '#831843', '#fbcfe8'),
   cheesecake: u('1533134242443-d4fd215305ad', 'cake', '#9d174d', '#fde68a'),
   tiramisu: u('1571877227200-a0d98ea607e9', 'cake', '#44403c', '#e7e5e4'),
-  kunefe: u('1519676867240-f03562e64548', 'cake', '#c2410c', '#fde68a'),
+  kunefe: u('', 'cake', '#c2410c', '#fde68a'),
   sutlac: u('1488477181946-6428a0291777', 'cake', '#a8a29e', '#fafaf9'),
   sandwich: u('1528735602780-2552fd46c7af', 'sandwich', '#a16207', '#fef3c7'),
   toast: u('1528736235302-52922df5c122', 'sandwich', '#b45309', '#fde68a'),
@@ -76,13 +77,13 @@ export const IMAGES: Record<string, ImageDef> = {
   tomato: u('1546094096-0df4bcaaa337', 'apple', '#dc2626', '#fecaca'),
   cucumber: u('1449300079323-02e209d9d3a6', 'carrot', '#15803d', '#dcfce7'),
   icecream: u('1497034825429-c343d7c6a68f', 'icecream', '#db2777', '#fce7f3'),
-  honey: u('1587049352846-4a222e784d38', 'droplet', '#b45309', '#fde68a'),
-  olives: u('1593030668930-8130abedd2b0', 'apple', '#3f6212', '#ecfccb'),
+  honey: u('', 'droplet', '#b45309', '#fde68a'),
+  olives: u('', 'apple', '#3f6212', '#ecfccb'),
   cleaning: u('1585421514738-01798e348b17', 'sparkles', '#0e7490', '#cffafe'),
-  dishsoap: u('1622560480605-d83c853bc5c3', 'sparkles', '#16a34a', '#dcfce7'),
+  dishsoap: u('', 'sparkles', '#16a34a', '#dcfce7'),
   tissue: u('1584556812952-905ffd0c611a', 'sparkles', '#64748b', '#f1f5f9'),
   shampoo: u('1631729371254-42c2892f0e6e', 'bath', '#7c3aed', '#ede9fe'),
-  toothpaste: u('1559591937-abc4b7d8a9e8', 'bath', '#0284c7', '#e0f2fe'),
+  toothpaste: u('', 'bath', '#0284c7', '#e0f2fe'),
   frozenpizza: u('1593560708920-61dd98c46a4e', 'snow', '#1e40af', '#dbeafe'),
   coffeebeans: u('1559056199-641a0ac8b55e', 'coffee', '#451a03', '#d6d3d1'),
   // Etkinlik
@@ -92,7 +93,7 @@ export const IMAGES: Record<string, ImageDef> = {
   seminar: u('1540575467063-178a50c2df87', 'mic', '#1e3a8a', '#bfdbfe'),
   club: u('1522202176988-66273c2fd55f', 'users', '#0f766e', '#99f6e4'),
   social: u('1529156069898-49953e39b3ac', 'users', '#be185d', '#fbcfe8'),
-  campus: u('1523050854058-8df90110c9f1', 'school', '#0b1736', '#93c5fd'),
+  campus: u('', 'school', '#0b1736', '#93c5fd'),
   library: u('1521587760476-6c12a4b040da', 'book', '#78350f', '#fde68a'),
   cinema: u('1489599849927-2ee91cede3ba', 'film', '#111827', '#f87171'),
   foodfest: u('1555939594-58d7cb561ad1', 'flame', '#9a3412', '#fdba74'),
